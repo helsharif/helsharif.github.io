@@ -2,13 +2,13 @@
 
 ### Senior Data Scientist • Machine Learning Engineer • Georgia Tech Ph.D.
 
-Hi, I’m Husayn. I’m a Senior Data Scientist and Georgia Tech Ph.D. with more than ten years of experience turning messy data into actionable systems through predictive modeling, generative AI, and geospatial analytics.
+Hi, I’m **Husayn**, a **Senior Data Scientist and Georgia Tech Ph.D.** with 15+ years of experience applying machine learning and geospatial analytics to **anticipate risks, optimize operations, and improve people's lives**.
 
-I’ve built models, data pipelines, AI applications, and analytical tools that serve fields including environmental science, education, public health, engineering, and business operations. My projects range from satellite-based water-quality monitoring and climate analytics to computer vision and agentic RAG systems.
+Throughout my career, I’ve applied these methods to challenges ranging from lake-wide water quality monitoring to climate risk assessment and industrial process optimization. My recent commercial work extends into **cloud-based ML deployment, MLOps, and AI applications built using RAG and agentic architectures**.
 
-My foundation in civil engineering and hydrology taught me to look beyond isolated datasets and approach problems as interconnected systems. I bring this holistic perspective to building intelligent tools that can positively impact people, communities, the environment, and the way important decisions are made.
+My engineering background has taught me to look at problems as part of larger systems. This perspective helps me develop solutions that account for real-world constraints and **deliver tangible improvements beyond model performance alone**.
 
-If you’re working on a problem where machine learning, AI, or geospatial analytics can make a meaningful difference, I’d be glad to connect.
+If you’re working on a problem where machine learning or AI can make a meaningful difference, I’d be glad to connect.
 
 🔗 **Portfolio:** [hesportfolio.com](https://hesportfolio.com/)  
 🔗 **LinkedIn:** [linkedin.com/in/husayn-el-sharif](https://www.linkedin.com/in/husayn-el-sharif)  
@@ -25,10 +25,10 @@ Python, SQL, R, MATLAB
 Scikit-Learn, TensorFlow, PyTorch, XGBoost, Deep Learning, Transfer Learning, Computer Vision
 
 **Data & MLOps**  
-Numpy, Pandas, PySpark, MLflow, Docker, Airflow, dbt, Streamlit, Git
+NumPy, Pandas, PySpark, MLflow, Docker, Airflow, dbt, Streamlit, Git
 
 **AI Engineering**  
-Prompt Engineering, Fine-Tuning, Agentic RAG, Claude Code, Codex
+LangChain, LangGraph, Agentic RAG, LLM Evaluation, Prompt Engineering, Fine-Tuning, Claude Code, Codex
 
 **Data Visualization**  
 Matplotlib, Seaborn, Plotly, Tableau, Power BI
@@ -37,7 +37,7 @@ Matplotlib, Seaborn, Plotly, Tableau, Power BI
 AWS, Google Cloud, Databricks, Snowflake, Hugging Face
 
 **Geospatial Analysis**  
-ArcGIS, QGIS, GeoPandas, Google Earth Engine
+ArcGIS, QGIS, GeoPandas, PostGIS, Google Earth Engine
 
 ---
 
@@ -53,13 +53,14 @@ ArcGIS, QGIS, GeoPandas, Google Earth Engine
 ### **Senior Data Scientist (Research Engineer)**
 
 **Georgia Institute of Technology, School of Civil & Environmental Engineering**  
-**Aug 2012 – Present · Atlanta, GA**
+**Aug 2012 – Dec 2026 · Atlanta, GA**
 
-- Developed and deployed an end-to-end ML pipeline using Sentinel-2 satellite imagery and Google Earth Engine to generate weekly chlorophyll-a maps across 150 km² of Lake Lanier at 30 m resolution for the Gwinnett County Department of Water Resources; trained county technicians to use the system for near-real-time water quality monitoring and early warning of harmful algal blooms, reducing reliance on costly field sampling.
-- Developed bias-correction and spatiotemporal downscaling algorithms for 16 climate models across two emissions scenarios, producing 4-km daily climate projections while preserving temperature-precipitation correlations. Integrated climate, soil, and crop data into ML models to predict crop yield and irrigation demand and quantify long-range agricultural risks across the ACF River Basin.
-- Ported and modernized the SAC-SMA hydrologic model from R to Python using OpenAI Codex, adding flexible time steps, units, and calibration objectives. Achieved 100% model fidelity through rigorous testing, enabling high-performance computational workflows to assess projected changes in Georgia's water availability through the year 2100.
+- Developed and deployed an end-to-end ML pipeline using Sentinel-2 satellite imagery and Google Earth Engine to generate weekly chlorophyll-a maps across 150 km² of Lake Lanier at 30 m resolution; trained Gwinnett County Department of Water Resources technicians to use the system for lake-wide water quality monitoring and early warning of harmful algal blooms at a fraction of the cost of expanding conventional field sampling.
+- Developed bias-correction and spatiotemporal downscaling algorithms for 16 climate models across two emissions scenarios, producing 4-km daily climate projections while preserving temperature-precipitation correlations. Integrated climate, soil, and crop data into ML models to predict crop yields and irrigation demand across the ACF River Basin, assessing long-term climate risks to a $1B+ annual agricultural economy.
+- Ported and modernized the SAC-SMA hydrologic model from R to Python using OpenAI Codex, adding flexible time steps, units, and calibration objectives. Achieved 100% model fidelity through rigorous testing, enabling high-performance computing workflows to assess projected changes in Georgia's water availability through the year 2100.
 - Developed and evaluated an artificial neural network (ANN) to predict daily solar radiation from meteorological data, reducing RMSE by up to 9.7% versus a calibrated empirical model and supporting long-term agricultural forecasting.
-- Oversaw $400K+ in annual federal and state research funding as Assistant Director of the Georgia Water Resources Institute, evaluating grant proposals for technical merit and practical impact, coordinating research awards, and ensuring timely technical and financial reporting to federal agencies.
+- Built a LangGraph agentic literature review system for hydrology and water resources research that searches scholarly journals, extracts evidence, verifies citations, and checks reported values, units, and study conditions against source passages. Built an evaluation harness to measure review quality, citation faithfulness, runtime, and API cost.
+- Administered $890K in federal and state research funding as Assistant Director of the Georgia Water Resources Institute, supporting applied research on flood risk, water supply, and water quality. Evaluated and selected grant proposals for technical merit and practical impact, coordinated with principal investigators, and ensured timely technical and financial reporting to federal agencies.
 - Mentored graduate researchers in data science, programming, and ML methods, supporting publications and conference presentations.
 
 ---
@@ -70,7 +71,7 @@ ArcGIS, QGIS, GeoPandas, Google Earth Engine
 **Sep 2025 – Present · Marietta, GA**
 
 - Developed an XGBoost lead-scoring system using weather, permit, valuation, and geospatial data, projecting a 12% revenue lift (~$450K per 600 leads) and improving precision-recall performance by 3.3x over a heuristic baseline. Added Platt calibration and SHAP for explainable per-lead insights.
-- Built an explainable RAG platform to match project requirements with qualified engineering firms, indexing 7K+ public profiles into ~70K retrieval documents using PostgreSQL/pgvector, embeddings, hybrid search, reciprocal rank fusion, and cross-encoder reranking.
+- Built and deployed a hybrid search engine on AWS to shortlist firms for civil, environmental, and industrial engineering projects across 9,500+ public profiles, using reciprocal rank fusion to combine PostgreSQL full-text search with pgvector semantic search powered by Amazon Bedrock embeddings.
 - Built an AI-powered lead-enrichment pipeline with Python, Google Gemini, and the Google Places API to surface high-value industrial prospects for an engineering consultancy, replacing manual prospecting with a scored outreach list and accelerating lead qualification.
 
 ---
@@ -186,7 +187,7 @@ Explore all projects on the [live portfolio](https://hesportfolio.com/#portfolio
 
 **Florida Atlantic University (Boca Raton, FL)**  
 
-- Degree Awarded: **May 2011**  
+- Degree Awarded: **Aug 2011**  
 - GPA: **3.81**  
 - Graduated **Magna Cum Laude**  
 - **FAU Presidential Honors List**
