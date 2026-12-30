@@ -8,7 +8,7 @@ Throughout my career, I’ve applied these methods to challenges ranging from la
 
 My engineering background has taught me to look at problems as part of larger systems. This perspective helps me develop solutions that account for real-world constraints and **deliver tangible improvements beyond model performance alone**.
 
-If you’re working on a problem where machine learning or AI can make a meaningful difference, I’d be glad to connect.
+If you’re working on a problem where machine learning and AI can make a meaningful difference, I’d be glad to connect.
 
 🔗 **Portfolio:** [hesportfolio.com](https://hesportfolio.com/)  
 🔗 **LinkedIn:** [linkedin.com/in/husayn-el-sharif](https://www.linkedin.com/in/husayn-el-sharif)  
